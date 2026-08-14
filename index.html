@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Montz - Jokenpô</title>
+  </head>
+  <body>
+    <img id="img-player" src="./assets/paper.png" alt="">
+    <div class="container">
+      <img id="rock" src="./assets/rock.png" alt="rock" onclick="playHuman('rock')">
+      <img id="paper" src="./assets/paper.png" alt="paper" onclick="playHuman('paper')">
+      <img id="scissors" src="./assets/scissors.png" alt="scissors" onclick="playHuman('scissors')">
+
+      <p>Sua Pontuação: <span class="your-score">0</span></p>
+      <p>Pontuação da Máquina: <span class="pc-score">0</span></p>
+    </div>
+    <img id="img-machine" src="./assets/rock.png" alt="">
+    <div class="result"><p></p></div>
+  </body>
+  <script src="./script.js"></script>
+</html>
